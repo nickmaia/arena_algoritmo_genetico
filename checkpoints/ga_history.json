@@ -1,0 +1,362 @@
+[
+  {
+    "generation": 1,
+    "best_fitness": 0.8880610651435239,
+    "best_points": 0.98562204075328,
+    "best_wins": 16,
+    "best_channels": 40,
+    "mean_points": 0.8702017368074267,
+    "seconds": 20.820415019989014
+  },
+  {
+    "generation": 2,
+    "best_fitness": 0.8923159625516726,
+    "best_points": 0.9923159625516725,
+    "best_wins": 16,
+    "best_channels": 41,
+    "mean_points": 0.915359140799163,
+    "seconds": 21.806172370910645
+  },
+  {
+    "generation": 3,
+    "best_fitness": 0.859048940222325,
+    "best_points": 0.9517318670515933,
+    "best_wins": 15,
+    "best_channels": 38,
+    "mean_points": 0.8949166911700385,
+    "seconds": 22.699122667312622
+  },
+  {
+    "generation": 4,
+    "best_fitness": 0.8835048501589405,
+    "best_points": 0.9786268013784527,
+    "best_wins": 16,
+    "best_channels": 39,
+    "mean_points": 0.8922250954716165,
+    "seconds": 23.527742385864258
+  },
+  {
+    "generation": 5,
+    "best_fitness": 0.888883528637988,
+    "best_points": 0.9840054798575002,
+    "best_wins": 16,
+    "best_channels": 39,
+    "mean_points": 0.8796404501819755,
+    "seconds": 22.044865369796753
+  },
+  {
+    "generation": 6,
+    "best_fitness": 0.8839082080616241,
+    "best_points": 0.9790301592811362,
+    "best_wins": 16,
+    "best_channels": 39,
+    "mean_points": 0.9036717045281497,
+    "seconds": 22.429221153259277
+  },
+  {
+    "generation": 7,
+    "best_fitness": 0.8869114993186251,
+    "best_points": 0.9795944261478934,
+    "best_wins": 16,
+    "best_channels": 38,
+    "mean_points": 0.9067797592907962,
+    "seconds": 22.03237247467041
+  },
+  {
+    "generation": 8,
+    "best_fitness": 0.8802761028845639,
+    "best_points": 0.9705200053235883,
+    "best_wins": 16,
+    "best_channels": 37,
+    "mean_points": 0.8940062267090765,
+    "seconds": 21.84393548965454
+  },
+  {
+    "generation": 9,
+    "best_fitness": 0.8946535871467167,
+    "best_points": 0.9848974895857411,
+    "best_wins": 16,
+    "best_channels": 37,
+    "mean_points": 0.8625658160371312,
+    "seconds": 22.92573118209839
+  },
+  {
+    "generation": 10,
+    "best_fitness": 0.882056989470536,
+    "best_points": 0.9723008919095604,
+    "best_wins": 16,
+    "best_channels": 37,
+    "mean_points": 0.8956561887778113,
+    "seconds": 22.07858109474182
+  },
+  {
+    "generation": 11,
+    "best_fitness": 0.8969098961478045,
+    "best_points": 0.9895928229770727,
+    "best_wins": 16,
+    "best_channels": 38,
+    "mean_points": 0.8181420165472119,
+    "seconds": 21.426280736923218
+  },
+  {
+    "generation": 12,
+    "best_fitness": 0.8836715314014462,
+    "best_points": 0.9763544582307144,
+    "best_wins": 16,
+    "best_channels": 38,
+    "mean_points": 0.8488240425359427,
+    "seconds": 23.90153956413269
+  },
+  {
+    "generation": 13,
+    "best_fitness": 0.8996592420262717,
+    "best_points": 0.9825860712945643,
+    "best_wins": 16,
+    "best_channels": 34,
+    "mean_points": 0.8994493845122467,
+    "seconds": 22.74007773399353
+  },
+  {
+    "generation": 14,
+    "best_fitness": 0.9015895251646242,
+    "best_points": 0.9918334276036486,
+    "best_wins": 16,
+    "best_channels": 37,
+    "mean_points": 0.8626400645224902,
+    "seconds": 23.872334241867065
+  },
+  {
+    "generation": 15,
+    "best_fitness": 0.8968536080672965,
+    "best_points": 0.9822194617258331,
+    "best_wins": 16,
+    "best_channels": 35,
+    "mean_points": 0.819385065254662,
+    "seconds": 21.939709663391113
+  },
+  {
+    "generation": 16,
+    "best_fitness": 0.9000029468892344,
+    "best_points": 0.985368800547771,
+    "best_wins": 16,
+    "best_channels": 35,
+    "mean_points": 0.847410661210295,
+    "seconds": 21.873578786849976
+  },
+  {
+    "generation": 17,
+    "best_fitness": 0.8938362025458951,
+    "best_points": 0.9767630318141878,
+    "best_wins": 16,
+    "best_channels": 34,
+    "mean_points": 0.8521159313241805,
+    "seconds": 23.90233874320984
+  },
+  {
+    "generation": 18,
+    "best_fitness": 0.8935080447405654,
+    "best_points": 0.9666787764478825,
+    "best_wins": 16,
+    "best_channels": 30,
+    "mean_points": 0.8437137297832745,
+    "seconds": 22.283689498901367
+  },
+  {
+    "generation": 19,
+    "best_fitness": 0.8999989663617151,
+    "best_points": 0.9780477468495199,
+    "best_wins": 16,
+    "best_channels": 32,
+    "mean_points": 0.8061357019390515,
+    "seconds": 23.715067148208618
+  },
+  {
+    "generation": 20,
+    "best_fitness": 0.8947370994652706,
+    "best_points": 0.9727858799530754,
+    "best_wins": 16,
+    "best_channels": 32,
+    "mean_points": 0.864988776937372,
+    "seconds": 24.2408287525177
+  },
+  {
+    "generation": 21,
+    "best_fitness": 0.8980728130299307,
+    "best_points": 0.9736825691274916,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8881160613203227,
+    "seconds": 23.2461895942688
+  },
+  {
+    "generation": 22,
+    "best_fitness": 0.889194492064195,
+    "best_points": 0.9696822969422437,
+    "best_wins": 16,
+    "best_channels": 33,
+    "mean_points": 0.8719884465575157,
+    "seconds": 23.875312328338623
+  },
+  {
+    "generation": 23,
+    "best_fitness": 0.878111474492644,
+    "best_points": 0.9659163525414245,
+    "best_wins": 16,
+    "best_channels": 36,
+    "mean_points": 0.8594176974740103,
+    "seconds": 25.398561716079712
+  },
+  {
+    "generation": 24,
+    "best_fitness": 0.8643372675569947,
+    "best_points": 0.9423860480447995,
+    "best_wins": 15,
+    "best_channels": 32,
+    "mean_points": 0.8487833519301718,
+    "seconds": 24.64663290977478
+  },
+  {
+    "generation": 25,
+    "best_fitness": 0.8613786631749543,
+    "best_points": 0.9369884192725152,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8317023860380554,
+    "seconds": 24.210598468780518
+  },
+  {
+    "generation": 26,
+    "best_fitness": 0.8942858482757462,
+    "best_points": 0.9698956043733071,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8315456793820806,
+    "seconds": 25.445152521133423
+  },
+  {
+    "generation": 27,
+    "best_fitness": 0.8970940225659884,
+    "best_points": 0.9727037786635493,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8186756426366304,
+    "seconds": 26.839998245239258
+  },
+  {
+    "generation": 28,
+    "best_fitness": 0.8826892971252351,
+    "best_points": 0.9582990532227961,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8857625676539292,
+    "seconds": 25.767248153686523
+  },
+  {
+    "generation": 29,
+    "best_fitness": 0.8825199552962935,
+    "best_points": 0.9532516626133667,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.8449120024964422,
+    "seconds": 26.543240785598755
+  },
+  {
+    "generation": 30,
+    "best_fitness": 0.8989488901890379,
+    "best_points": 0.9745586462865988,
+    "best_wins": 16,
+    "best_channels": 31,
+    "mean_points": 0.8523599048530855,
+    "seconds": 25.244476556777954
+  },
+  {
+    "generation": 31,
+    "best_fitness": 0.9190569728950746,
+    "best_points": 0.9897886802121477,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.8564616868407349,
+    "seconds": 24.198254585266113
+  },
+  {
+    "generation": 32,
+    "best_fitness": 0.9067539593719123,
+    "best_points": 0.9750466422987415,
+    "best_wins": 16,
+    "best_channels": 28,
+    "mean_points": 0.886097513792413,
+    "seconds": 24.58896017074585
+  },
+  {
+    "generation": 33,
+    "best_fitness": 0.8935059872058939,
+    "best_points": 0.9642376945229671,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.799506346753693,
+    "seconds": 23.13276243209839
+  },
+  {
+    "generation": 34,
+    "best_fitness": 0.9065681314502583,
+    "best_points": 0.9772998387673315,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.8376322260616003,
+    "seconds": 25.414548873901367
+  },
+  {
+    "generation": 35,
+    "best_fitness": 0.9026582125134672,
+    "best_points": 0.9733899198305405,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.8232090983095821,
+    "seconds": 23.637039184570312
+  },
+  {
+    "generation": 36,
+    "best_fitness": 0.8836651292022804,
+    "best_points": 0.9495187877388658,
+    "best_wins": 16,
+    "best_channels": 27,
+    "mean_points": 0.8436052003051201,
+    "seconds": 26.09188485145569
+  },
+  {
+    "generation": 37,
+    "best_fitness": 0.9043767501660211,
+    "best_points": 0.9775474818733382,
+    "best_wins": 16,
+    "best_channels": 30,
+    "mean_points": 0.9088653352246104,
+    "seconds": 23.92259383201599
+  },
+  {
+    "generation": 38,
+    "best_fitness": 0.9184214782525342,
+    "best_points": 0.9867141611793635,
+    "best_wins": 16,
+    "best_channels": 28,
+    "mean_points": 0.8969402560918615,
+    "seconds": 22.949950218200684
+  },
+  {
+    "generation": 39,
+    "best_fitness": 0.9174488634728722,
+    "best_points": 0.9906195951801893,
+    "best_wins": 16,
+    "best_channels": 30,
+    "mean_points": 0.8647805052875898,
+    "seconds": 22.471590518951416
+  },
+  {
+    "generation": 40,
+    "best_fitness": 0.9101060358096464,
+    "best_points": 0.9808377431267197,
+    "best_wins": 16,
+    "best_channels": 29,
+    "mean_points": 0.9083571024662248,
+    "seconds": 22.045626878738403
+  }
+]
