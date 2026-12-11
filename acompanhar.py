@@ -20,11 +20,11 @@ def number(file, name):
 
 
 STAGES = [  # (nome, começo da linha no log, total de rodadas, histórico com o placar)
-    ("IMITAÇÃO: copiando o professor", "imitação ", number("imitar.py", "rounds"), "imitacao_history.json"),
+    ("IMITAÇÃO: copiando o professor", "imitação ", number("imitar.py", "rounds"), "1_professor/imitacao_history.json"),
     ("PSO: procurando a melhor configuração", "iteração ",
-     number("pso.py", "particles") * number("pso.py", "iterations"), "pso_temp_history.json"),
-    ("PPO: aprendendo a jogar melhor", "atualização ", number("ppo.py", "updates"), "ppo_history.json"),
-    ("AG: refinando a rede", "geração ", number("ga.py", "generations"), "ga_history.json"),
+     number("pso.py", "particles") * number("pso.py", "iterations"), "2_pso/pso_temp_history.json"),
+    ("PPO: aprendendo a jogar melhor", "atualização ", number("ppo.py", "updates"), "3_ppo/ppo_history.json"),
+    ("AG: refinando a rede", "geração ", number("ga.py", "generations"), "4_ag/ga_history.json"),
 ]
 
 
@@ -55,7 +55,7 @@ def scoreboard(history):
     last = [h for h in history if "opponents" in h][-LAST:]
     total = lambda key, name: sum(h[key].get(name, 0) for h in last)  # noqa: E731
     played = {n: [total("train_wins", n), total("opponents", n)] for n in ("random", "heuristic", "self", "league")}
-    if not list(CHECKPOINTS.glob("pso_top_*.pt")):      # sem PSO, a liga é ele mesmo
+    if not list(CHECKPOINTS.glob("2_pso/pso_top_*.pt")):      # sem PSO, a liga é ele mesmo
         for k in (0, 1):
             played["self"][k] += played["league"][k]
         del played["league"]
@@ -89,7 +89,7 @@ def panel():
     history = load(history_name)
     if any("opponents" in h for h in history):
         out += ["", *scoreboard(history)]
-    if history_name == "imitacao_history.json" and history:
+    if history_name == "1_professor/imitacao_history.json" and history:
         out += ["", f"Faz igual ao professor em {100 * history[-1]['accuracy']:.0f}% das jogadas"]
     tests = [re.search(r"vitórias (\d+)/(\d+)", line) for line in rounds if "||" in line]
     tests = [m for m in tests if m]

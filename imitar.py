@@ -8,7 +8,7 @@ aprender a sair das situações em que ela mesma se mete.
 Uso (dentro desta pasta, com a .venv da arena):
     ../arena/.venv/bin/python imitar.py
 
-Entrega: checkpoints/imitacao.pt
+Entrega: checkpoints/1_professor/imitacao.pt
 """
 import json
 import time
@@ -80,7 +80,7 @@ def collect(args):
 
 
 def main():
-    save_dir = Path(ppo.CFG["save"]["dir"])
+    save_dir = Path(ppo.CFG["save"]["dir"]) / "1_professor"
     save_dir.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(CFG["seed"])
     torch.manual_seed(CFG["seed"])

@@ -13,7 +13,7 @@ Uso (dentro desta pasta, com a .venv da arena):
     ../arena/.venv/bin/python ppo.py
 
 Assistir a melhor rede:
-    ../arena/.venv/bin/python assistir.py --weights checkpoints/ppo_best.pt
+    ../arena/.venv/bin/python assistir.py --weights checkpoints/3_ppo/ppo_best.pt
 """
 import copy
 import json
@@ -61,9 +61,9 @@ CFG = {
         "start": {"random": 0.80, "heuristic": 0.10, "self": 0.05, "league": 0.05},
         "end": {"random": 0.05, "heuristic": 0.40, "self": 0.10, "league": 0.45},
     },
-    "league": "pso_top_*.pt",       # redes do enxame que viram rivais
+    "league": "2_pso/pso_top_*.pt",       # redes do enxame que viram rivais
     # rede inicial: a primeira que existir; senão, pesos aleatórios
-    "start_from": ["pso_winner.pt", "imitacao.pt"],
+    "start_from": ["2_pso/pso_winner.pt", "1_professor/imitacao.pt"],
     "resume": True,                 # continua do ppo_best.pt, se existir (já na mistura `end`)
     "reward": {                     # pesos da recompensa do ambiente (TankGridConfig)
         "reward_score": 0.02,
@@ -96,7 +96,7 @@ CFG = {
     },
     "save": {
         "dir": str(HERE / "checkpoints"),
-        "name": "ppo",              # gera ppo_best.pt, ppo_last.pt e ppo_history.json
+        "name": "3_ppo/ppo",          # gera ppo_best.pt, ppo_last.pt e ppo_history.json
     },
 }
 
@@ -341,7 +341,7 @@ def save_checkpoint(path, policy, critic, update, points, cfg):
 def load_pso_config(cfg):
     """Aplica a configuração escolhida pelo enxame (pso.py), se existir."""
     cfg = copy.deepcopy(cfg)
-    path = Path(cfg["save"]["dir"]) / "pso_best.json"
+    path = Path(cfg["save"]["dir"]) / "2_pso" / "pso_best.json"
     if path.exists():
         best = json.loads(path.read_text())
         cfg["ppo"].update(best["ppo"])
@@ -362,6 +362,7 @@ def train(cfg, pool, verbose=True):
     save_dir.mkdir(parents=True, exist_ok=True)
     name = cfg["save"]["name"]
     best_path = save_dir / f"{name}_best.pt"
+    best_path.parent.mkdir(exist_ok=True)
     history_path = save_dir / f"{name}_history.json"
     resume = cfg["resume"] and best_path.exists()
     history = json.loads(history_path.read_text()) if resume and history_path.exists() else []

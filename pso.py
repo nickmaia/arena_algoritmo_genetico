@@ -11,7 +11,7 @@ Uso (dentro desta pasta, com a .venv da arena):
 Cada partícula segue uma das 5 melhores (que não seja ela mesma). No fim, as 5
 melhores redes continuam treinando por mais tempo, e fica a vencedora.
 
-Entrega, em checkpoints/ (o ppo.py lê tudo sozinho):
+Entrega, em checkpoints/2_pso/ (o ppo.py lê tudo sozinho):
     pso_best.json              configuração vencedora
     pso_winner.pt              rede vencedora, de onde o PPO começa
     pso_top_01.pt ... _10.pt   as 10 melhores redes, rivais no treino do PPO
@@ -112,9 +112,9 @@ def score(particle, pool, updates, games, start_from=None):
                        opponents=["random", "heuristic"])
     cfg["resume"] = False           # no enxame, todas partem da mesma rede inicial
     # na final, cada uma continua da própria rede
-    cfg["start_from"] = [start_from or "imitacao.pt"]
+    cfg["start_from"] = [start_from or "1_professor/imitacao.pt"]
     cfg["league"] = None
-    cfg["save"]["name"] = "pso_temp"
+    cfg["save"]["name"] = "2_pso/pso_temp"
     return ppo.train(cfg, pool, verbose=False)
 
 
@@ -154,7 +154,7 @@ def keep_network(archive, particle, path, save_dir):
 
 def main():
     rng = np.random.default_rng(CFG["seed"])
-    save_dir = Path(ppo.CFG["save"]["dir"])
+    save_dir = Path(ppo.CFG["save"]["dir"]) / "2_pso"
     save_dir.mkdir(parents=True, exist_ok=True)
     n_dims = len(CFG["space"])
 
@@ -211,7 +211,7 @@ def main():
         bar.close()
         for k, (_, particle, _) in enumerate(tqdm(finalists, desc="PSO, final"), start=1):
             points = score(particle, pool, CFG["final"]["updates"], CFG["final"]["games"],
-                           start_from=f"pso_top_{k:02d}.pt")
+                           start_from=f"2_pso/pso_top_{k:02d}.pt")
             if not final or points > max(f["points"] for f in final):
                 shutil.copy(save_dir / "pso_temp_best.pt", save_dir / "pso_winner.pt")
             # com poucas configurações, as redes da final completam as 10 rivais

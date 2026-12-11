@@ -10,4 +10,4 @@ JANELA=$!
 trap 'kill $JANELA 2>/dev/null' EXIT
 
 # as barras tqdm aparecem no terminal; as linhas detalhadas vão para o log
-([ -f checkpoints/imitacao.pt ] || $PY imitar.py; $PY pso.py && $PY ppo.py && $PY ga.py) > checkpoints/treino.log
+([ -f checkpoints/1_professor/imitacao.pt ] || $PY imitar.py; $PY pso.py && $PY ppo.py && $PY ga.py) > checkpoints/treino.log

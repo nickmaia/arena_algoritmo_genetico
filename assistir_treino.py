@@ -25,7 +25,8 @@ from tankgrid.agents import PolicyBot, make_bot  # noqa: E402
 from ppo import MAX_STEPS  # noqa: E402
 
 CHECKPOINTS = HERE / "checkpoints"
-NAMES = ["imitacao.pt", "pso_temp_best.pt", "pso_winner.pt", "ppo_best.pt", "ppo_last.pt", "ga_best.pt"]
+NAMES = ["1_professor/imitacao.pt", "2_pso/pso_temp_best.pt", "2_pso/pso_winner.pt",
+         "3_ppo/ppo_best.pt", "3_ppo/ppo_last.pt", "4_ag/ga_best.pt"]
 FPS = 20
 
 

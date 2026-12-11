@@ -1,6 +1,6 @@
 """Algoritmo genético (DEAP) trabalhando para o modelo: etapa 3 do plano PSO -> PPO -> AG.
 
-Parte da melhor rede do PPO (ppo_best.pt). Cada indivíduo tem:
+Parte da rede do fim do PPO (ppo_last.pt). Cada indivíduo tem:
   - 41 bits: 1 mantém o canal da observação, 0 descarta (seleção de características);
   - os pesos da última camada da rede, que sofrem mutação leve.
 
@@ -11,7 +11,7 @@ Desligar um canal é zerar os pesos que saem dele; por isso o agent.py não muda
 Uso (dentro desta pasta, com a .venv da arena):
     ../arena/.venv/bin/python ga.py
 
-Entrega: checkpoints/ga_best.pt, só se ganhar mais partidas que a rede do PPO.
+Entrega: checkpoints/4_ag/ga_best.pt, só se ganhar mais partidas que a rede do PPO.
 """
 import copy
 import json
@@ -125,8 +125,9 @@ def main():
     cfg = CFG["ga"]
     random.seed(CFG["seed"])            # o DEAP usa o random do Python
     rng = np.random.default_rng(CFG["seed"])
-    save_dir = Path(ppo.CFG["save"]["dir"])
-    source = save_dir / "ppo_best.pt"
+    save_dir = Path(ppo.CFG["save"]["dir"]) / "4_ag"
+    save_dir.mkdir(parents=True, exist_ok=True)
+    source = save_dir.parent / "3_ppo" / "ppo_last.pt"
     if not source.exists():
         raise SystemExit(f"{source} não existe: rode o ppo.py antes")
 
