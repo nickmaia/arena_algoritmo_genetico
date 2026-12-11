@@ -1,0 +1,7 @@
+{
+  "time": "Maia",
+  "integrantes": [
+    {"nome": "Nicole Maia", "matricula": "sem matrícula"}
+  ],
+  "alteracoes": "agent.py: rede trocada por uma CNN que usa a janela 15x15, com um canal extra para o papel do tanque (2 de torre e 1 vigia). Treino: imitação de um professor, PSO para escolher a configuração e a rede inicial, e PPO com GAE contra random, heuristic, ela mesma e as redes do PSO. Os pesos são os do fim do PPO."
+}
